@@ -1,31 +1,32 @@
-.header{
-height:56px;
-background:#1B8C3E;
-color:white;
+.right{
 display:flex;
 align-items:center;
-justify-content:space-between;
-padding:0 20px;
+gap:12px;
 }
 
-.left{
-display:flex;
-align-items:center;
-gap:15px;
+.userName{
+font-size:14px;
+opacity:0.9;
 }
 
-.menuBtn{
-background:none;
-border:none;
-font-size:22px;
+.logoutBtn{
+background:rgba(255,255,255,0.15);
+border:1px solid rgba(255,255,255,0.3);
 color:white;
+padding:6px 12px;
+border-radius:6px;
 cursor:pointer;
+font-size:0.85rem;
+transition:all 0.2s ease;
 }
 
-.avatar{
-background:white;
-color:#1B8C3E;
-padding:5px 10px;
-border-radius:50%;
-font-weight:bold;
+/* Hover effect */
+.logoutBtn:hover{
+background:rgba(255,255,255,0.25);
+transform:translateY(-1px);
+}
+
+/* Click effect */
+.logoutBtn:active{
+transform:scale(0.95);
 }
